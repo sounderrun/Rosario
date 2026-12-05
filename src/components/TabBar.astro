@@ -1,12 +1,12 @@
 ---
-import BibleIcon from '@phosphor-icons/core/regular/book-open-text.svg';
-import BibleIconFill from '@phosphor-icons/core/fill/book-open-text-fill.svg';
-import LibraryIcon from '@phosphor-icons/core/regular/books.svg';
-import LibraryIconFill from '@phosphor-icons/core/fill/books-fill.svg';
-import ChatIcon from '@phosphor-icons/core/regular/chat-circle-text.svg';
-import ChatIconFill from '@phosphor-icons/core/fill/chat-circle-text-fill.svg';
-import TriviaIcon from '@phosphor-icons/core/regular/seal-question.svg';
-import TriviaIconFill from '@phosphor-icons/core/fill/seal-question-fill.svg';
+import BibleIcon from '../assets/icons/book-open-text.svg';
+import BibleIconFill from '../assets/icons/book-open-text-fill.svg';
+import LibraryIcon from '../assets/icons/books.svg';
+import LibraryIconFill from '../assets/icons/books-fill.svg';
+import ChatIcon from '../assets/icons/chat-circle-text.svg';
+import ChatIconFill from '../assets/icons/chat-circle-text-fill.svg';
+import TriviaIcon from '../assets/icons/seal-question.svg';
+import TriviaIconFill from '../assets/icons/seal-question-fill.svg';
 import { NAV, currentFor } from '../lib/nav';
 
 const ICONS = {
@@ -45,7 +45,6 @@ const { pathname } = Astro.url;
     background: color-mix(in oklab, var(--paper-raised) 94%, transparent);
     border-top: 1px solid var(--rule);
     backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
   }
 
   ul {

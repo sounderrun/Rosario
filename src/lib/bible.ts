@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 
 export interface Verse { v: string; t: string }
 export interface Chapter { c: number; verses: Verse[] }
@@ -23,7 +23,6 @@ export const TRANSLATIONS = {
 } as const;
 export type TranslationId = keyof typeof TRANSLATIONS;
 export const TRANSLATION_IDS = Object.keys(TRANSLATIONS) as TranslationId[];
-export const DEFAULT_TRANSLATION: TranslationId = 'webc';
 
 export interface Book {
   /** Position in the 73-book Catholic canon, shared by both translations. */
@@ -38,10 +37,14 @@ export interface Book {
   chapters: number;
 }
 
-const DATA_DIR = path.join(process.cwd(), 'src', 'data', 'bible');
+const DATA_DIR = [
+  new URL('../data/bible/', import.meta.url),
+  new URL('../../../src/data/bible/', import.meta.url),
+  new URL('src/data/bible/', pathToFileURL(`${process.cwd()}/`)),
+].find((dir) => fs.existsSync(dir))!;
 
 const readJson = (t: TranslationId, file: string) =>
-  JSON.parse(fs.readFileSync(path.join(DATA_DIR, t, `${file}.json`), 'utf8'));
+  JSON.parse(fs.readFileSync(new URL(`${t}/${file}.json`, DATA_DIR), 'utf8'));
 
 const displayName = (name: string) => name.replace(/ \(Greek\)$/, '');
 const toSlug = (name: string) => {

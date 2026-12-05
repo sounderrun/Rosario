@@ -1,10 +1,11 @@
 ---
 import Base from '../../../../layouts/Base.astro';
 import TranslationSwitch from '../../../../components/TranslationSwitch.astro';
-import CaretLeft from '@phosphor-icons/core/regular/caret-left.svg';
+import CaretLeft from '../../../../assets/icons/caret-left.svg';
 import {
   TRANSLATIONS,
   TRANSLATION_IDS,
+  bibleHref,
   bookHref,
   chapterHref,
   chapterLabel,
@@ -52,8 +53,8 @@ const hrefs = Object.fromEntries(
 <Base title={`${label} (${TRANSLATIONS[t].label})`} description={`Read ${label} in the ${TRANSLATIONS[t].name}.`}>
   <article class="container reader">
     <div class="bar">
-      <a class="back" href={bookHref(t, book)}>
-        <CaretLeft width="18" height="18" aria-hidden="true" />{book.id === 'PSA' ? 'Psalms' : 'Chapters'}
+      <a class="back" href={book.chapters === 1 ? bibleHref(t) : bookHref(t, book)}>
+        <CaretLeft width="18" height="18" aria-hidden="true" />{book.chapters === 1 ? 'All books' : book.id === 'PSA' ? 'Psalms' : 'Chapters'}
       </a>
       <TranslationSwitch current={t} hrefs={hrefs} />
     </div>
@@ -91,28 +92,6 @@ const hrefs = Object.fromEntries(
   .reader {
     max-width: 38rem;
     padding-block: 1.25rem 0;
-  }
-
-  .bar {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0.75rem 1rem;
-    margin-bottom: clamp(1.75rem, 5vh, 3rem);
-  }
-
-  .back {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.25rem;
-    min-height: 2.75rem;
-    color: var(--ink-soft);
-    text-decoration: none;
-  }
-
-  .back:hover {
-    color: var(--accent);
   }
 
   h1 {
@@ -157,42 +136,5 @@ const hrefs = Object.fromEntries(
     line-height: 0;
     vertical-align: 0.55em;
     font-variant-numeric: lining-nums;
-  }
-
-  .pager {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1rem;
-    margin-top: 3rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid var(--rule);
-  }
-
-  .pager a {
-    display: grid;
-    gap: 0.1rem;
-    padding-block: 0.5rem;
-    text-decoration: none;
-    color: var(--ink);
-  }
-
-  .pager .next {
-    grid-column: 2;
-    text-align: right;
-  }
-
-  .rubric {
-    font-size: 0.9375rem;
-  }
-
-  .where {
-    font-family: var(--font-display), Georgia, serif;
-    font-size: 1.5rem;
-    font-weight: 600;
-    line-height: 1.15;
-  }
-
-  .pager a:hover .where {
-    color: var(--accent);
   }
 </style>

@@ -1,7 +1,7 @@
 ---
 import Base from '../../../../layouts/Base.astro';
 import TranslationSwitch from '../../../../components/TranslationSwitch.astro';
-import CaretLeft from '@phosphor-icons/core/regular/caret-left.svg';
+import CaretLeft from '../../../../assets/icons/caret-left.svg';
 import {
   TRANSLATIONS,
   TRANSLATION_IDS,
@@ -45,28 +45,6 @@ const chapters = Array.from({ length: book.chapters }, (_, i) => i + 1);
   .page {
     max-width: 48rem;
     padding-block: 1.25rem 0;
-  }
-
-  .bar {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0.75rem 1rem;
-    margin-bottom: clamp(1.75rem, 5vh, 3rem);
-  }
-
-  .back {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.25rem;
-    min-height: 2.75rem;
-    color: var(--ink-soft);
-    text-decoration: none;
-  }
-
-  .back:hover {
-    color: var(--accent);
   }
 
   h1 {

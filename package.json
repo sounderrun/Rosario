@@ -8,7 +8,9 @@
   },
   "scripts": {
     "dev": "astro dev",
+    "check": "astro check",
     "build": "astro build",
+    "test": "node --test tests/rosario.test.mjs",
     "preview": "astro build && wrangler dev",
     "deploy": "astro build && wrangler deploy",
     "astro": "astro"
@@ -16,10 +18,12 @@
   "dependencies": {
     "@fontsource/cormorant-garamond": "^5.3.0",
     "@fontsource/literata": "^5.3.0",
-    "@phosphor-icons/core": "^2.1.1",
     "astro": "^7.3.8"
   },
   "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^26.6.11",
+    "typescript": "^6.0.3",
     "wrangler": "^4.150.0"
   }
 }

@@ -1,6 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { RANKS, dayHref, getDays, getReadings, type Day } from '../../lib/liturgy';
+import { dayHref, dayMeta, getDays, getReadings, type Day } from '../../lib/liturgy';
 
 export function getStaticPaths() {
   const days = getDays();
@@ -16,11 +16,10 @@ const fmt = (date: string) =>
   new Date(`${date}T12:00:00Z`).toLocaleDateString('en-US', {
     weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
   });
-const rank = RANKS[day.rank] ?? '';
 ---
 <Base title={`${day.name}, ${fmt(day.date)}`} description={`Mass readings for ${fmt(day.date)}: ${readings.map((r) => r.ref).join('; ')}.`}>
   <article class="container day">
-    <p class="eyebrow">{day.season}{rank && rank !== day.season && ` · ${rank}`}</p>
+    <p class="eyebrow">{dayMeta(day)}</p>
     <h1>{day.name}</h1>
     <p class="date"><time datetime={day.date}>{fmt(day.date)}</time></p>
 
@@ -161,39 +160,10 @@ const rank = RANKS[day.rank] ?? '';
   }
 
   .pager {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1rem;
     margin-top: 2.5rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid var(--rule);
-  }
-
-  .pager a {
-    display: grid;
-    gap: 0.1rem;
-    padding-block: 0.5rem;
-    text-decoration: none;
-    color: var(--ink);
-  }
-
-  .pager .next {
-    grid-column: 2;
-    text-align: right;
-  }
-
-  .rubric {
-    font-size: 0.9375rem;
   }
 
   .where {
-    font-family: var(--font-display), Georgia, serif;
     font-size: 1.25rem;
-    font-weight: 600;
-    line-height: 1.15;
-  }
-
-  .pager a:hover .where {
-    color: var(--accent);
   }
 </style>

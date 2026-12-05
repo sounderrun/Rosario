@@ -1,7 +1,7 @@
 // Download the World English Bible Catholic Edition (eBible.org, public domain) as USFM
 // and write one JSON file per book to src/data/bible/webc/, in Catholic canon order.
-// Keeps verse text, chapter titles (Psalms, Sir 51) and book introductions (Prologue of
-// Sirach); drops footnotes, cross-references, section headings and Strong's tags. Run: node scripts/import-webc.mjs
+// Keeps verse text; drops footnotes, cross-references, section headings, titles,
+// introductions and Strong's tags. Run: node scripts/import-webc.mjs
 import { createHash } from 'node:crypto';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { inflateRawSync } from 'node:zlib';
@@ -55,7 +55,6 @@ function parseBook(usfm, file) {
   if (stray) throw new Error(`${file}: unhandled markup "${stray[0]}"`);
   const meta = {};
   const chapters = [];
-  const intro = [];
   let chapter = null;
   let verse = null;
   const re = /\\([a-z]+\d*) ?([^\\]*)/g;
@@ -72,20 +71,10 @@ function parseBook(usfm, file) {
       verse = { v: m[1], t: m[2] };
       chapter.verses.push(verse);
     } else if (FLOW.test(mk)) {
-      // Unnumbered text before verse 1 (Sir 51 superscription) is a chapter title.
       if (verse) verse.t += ' ' + body;
-      else if (body.trim() && chapter) chapter.title = ((chapter.title ?? '') + ' ' + body).trim();
-      else if (body.trim()) throw new Error(`${file}: text before first chapter "${body.slice(0, 40)}"`);
+      else if (body.trim() && !chapter) throw new Error(`${file}: text before first chapter "${body.slice(0, 40)}"`);
     } else if (HEAD.test(mk)) {
-      // A \d before verse 1 is the Psalm title; later ones (Ps 119 ALEPH, BETH...) are headings.
-      if (mk === 'd') {
-        if (!chapter) throw new Error(`${file}: \\d before first chapter`);
-        if (!chapter.verses.length) chapter.title = body.trim();
-      } else if (/^(is\d|ip)$/.test(mk)) {
-        // Book introduction: WEB editorial notes and the Prologue of Sirach.
-        if (chapter) throw new Error(`${file}: introduction text inside chapter ${chapter.c}`);
-        intro.push({ heading: mk !== 'ip', text: body.replace(/\s+/g, ' ').trim() });
-      } else if (!(mk in meta)) meta[mk] = body.trim();
+      if (!(mk in meta)) meta[mk] = body.trim();
     } else {
       throw new Error(`${file}: unhandled marker \\${mk}`);
     }
@@ -93,13 +82,9 @@ function parseBook(usfm, file) {
   for (const ch of chapters) {
     for (const v of ch.verses) {
       v.t = v.t.replace(/\s+/g, ' ').trim();
-      // WEB keeps the number of a verse the best manuscripts omit; its text is only a footnote.
-      if (!v.t) v.omitted = true;
     }
   }
-  const book = { id: meta.id.split(' ')[0], name: meta.toc2, abbr: meta.toc3, chapters };
-  if (intro.length) book.intro = intro;
-  return book;
+  return { id: meta.id.split(' ')[0], name: meta.toc2, chapters };
 }
 
 const res = await fetch(SRC);
@@ -126,7 +111,7 @@ for (const id of CANON) {
   writeFileSync(new URL(`${id.toLowerCase()}.json`, OUT), JSON.stringify(book));
   const n = book.chapters.reduce((s, c) => s + c.verses.length, 0);
   verses += n;
-  index.push({ id, slug: id.toLowerCase(), name: book.name, abbr: book.abbr, chapters: book.chapters.length });
+  index.push({ id, slug: id.toLowerCase(), name: book.name, chapters: book.chapters.length });
 }
 writeFileSync(new URL('index.json', OUT), JSON.stringify({
   edition: 'World English Bible Catholic Edition',

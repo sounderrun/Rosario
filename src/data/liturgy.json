@@ -31,7 +31,7 @@
   "rank": "OPT_MEMORIAL",
   "readings": {
    "firstReading": "1 John 2:29–3:6",
-   "psalm": "Psalm 98:1, 3cd-4, 5-6",
+   "psalm": "Psalm 98:1, 3cd-4, 5-6",
    "gospel": "John 1:29-34"
   },
   "usccb": "https://bible.usccb.org/bible/readings/010326.cfm"
@@ -68,7 +68,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "1 John 4:7-10",
-   "psalm": "Psalm 72:1-2, 3-4, 7-8",
+   "psalm": "Psalm 72:1-2, 3-4, 7-8",
    "gospel": "Mark 6:34-44"
   },
   "usccb": "https://bible.usccb.org/bible/readings/010626.cfm"
@@ -895,7 +895,7 @@
   "rank": "SUNDAY",
   "readings": {
    "firstReading": "1 Samuel 16:1b, 6-7, 10-13a",
-   "psalm": "Psalm 23: 1-3a, 3b-4, 5, 6",
+   "psalm": "Psalm 23:1-3a, 3b-4, 5, 6",
    "secondReading": "Ephesians 5:8-14",
    "gospel": "John 9:1-41"
   },
@@ -1066,10 +1066,10 @@
   "name": "Palm Sunday",
   "rank": "SUNDAY",
   "readings": {
-   "gospel": "Matthew 26:14—27:66",
    "firstReading": "Isaiah 50:4-7",
    "psalm": "Psalm 22:8-9, 17-18, 19-20, 23-24",
-   "secondReading": "Philippians 2:6-11"
+   "secondReading": "Philippians 2:6-11",
+   "gospel": "Matthew 26:14—27:66"
   },
   "usccb": "https://bible.usccb.org/bible/readings/032926.cfm"
  },
@@ -1141,9 +1141,9 @@
   "name": "Holy Saturday/Easter Vigil",
   "rank": "TRIDUUM",
   "readings": {
+   "firstReading": "Isaiah 54:5-14",
    "psalm": "Psalm 118:1-2, 16-17, 22-23",
    "secondReading": "Exodus 14:15—15:1",
-   "firstReading": "Isaiah 54:5-14",
    "gospel": "Matthew 28:1-10"
   },
   "usccb": "https://bible.usccb.org/bible/readings/040426.cfm"
@@ -1410,7 +1410,7 @@
   "rank": "SUNDAY",
   "readings": {
    "firstReading": "Acts 2:14a, 36-41",
-   "psalm": "Psalm 23: 1-3a, 3b4, 5, 6",
+   "psalm": "Psalm 23:1-3a, 3b-4, 5, 6",
    "secondReading": "1 Peter 2:20b-25",
    "gospel": "John 10:1-10"
   },
@@ -2056,7 +2056,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "Sirach 48:1-14",
-   "psalm": "Psalm 97:1-2, 3-4, 5-6, 7",
+   "psalm": "Psalm 97:1-2, 3-4, 5-6, 7",
    "gospel": "Matthew 6:7-15"
   },
   "usccb": "https://bible.usccb.org/bible/readings/061826.cfm"
@@ -2117,7 +2117,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "2 Kings 19:9b-11, 14-21, 31-35a, 36",
-   "psalm": "Psalm 48:2-3Ab, 3cd-4, 10-11",
+   "psalm": "Psalm 48:2-3Ab, 3cd-4, 10-11",
    "gospel": "Matthew 7:6, 12-14"
   },
   "usccb": "https://bible.usccb.org/bible/readings/062326.cfm"
@@ -2154,7 +2154,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "2 Kings 25:1-12",
-   "psalm": "Psalm 137:1-2, 3, 4-5, 6",
+   "psalm": "Psalm 137:1-2, 3, 4-5, 6",
    "gospel": "Matthew 8:1-4"
   },
   "usccb": "https://bible.usccb.org/bible/readings/062626.cfm"
@@ -2166,7 +2166,7 @@
   "rank": "OPT_MEMORIAL",
   "readings": {
    "firstReading": "Lamentations 2:2, 10-14, 18-19",
-   "psalm": "Psalm 74:1b-2, 3-5, 6-7, 20-21",
+   "psalm": "Psalm 74:1b-2, 3-5, 6-7, 20-21",
    "gospel": "Matthew 8:5-17"
   },
   "usccb": "https://bible.usccb.org/bible/readings/062726.cfm"
@@ -2216,7 +2216,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "Amos 5:14-15, 21-24",
-   "psalm": "Psalm 50:7, 8-9, 10-11, 12-13, 16bc-17",
+   "psalm": "Psalm 50:7, 8-9, 10-11, 12-13, 16bc-17",
    "gospel": "Matthew 8:28-34"
   },
   "usccb": "https://bible.usccb.org/bible/readings/070126.cfm"
@@ -2252,7 +2252,7 @@
   "rank": "OPT_MEMORIAL",
   "readings": {
    "firstReading": "Amos 9:11-15",
-   "psalm": "Psalm 85:9 and 10, 11-12, 13-14",
+   "psalm": "Psalm 85:9 and 10, 11-12, 13-14",
    "gospel": "Matthew 9:14-17"
   },
   "usccb": "https://bible.usccb.org/bible/readings/070426.cfm"
@@ -2313,7 +2313,7 @@
   "rank": "OPT_MEMORIAL",
   "readings": {
    "firstReading": "Hosea 11:1-4, 8e-9",
-   "psalm": "Psalm 80:2ac, 3b, 15-16",
+   "psalm": "Psalm 80:2ac, 3b, 15-16",
    "gospel": "Matthew 10:7-15"
   },
   "usccb": "https://bible.usccb.org/bible/readings/070926.cfm"
@@ -2325,7 +2325,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "Hosea 14:2-10",
-   "psalm": "Psalm 51:3-4, 8-9, 12-13, 14, 17",
+   "psalm": "Psalm 51:3-4, 8-9, 12-13, 14, 17",
    "gospel": "Matthew 10:16-23"
   },
   "usccb": "https://bible.usccb.org/bible/readings/071026.cfm"
@@ -2337,7 +2337,7 @@
   "rank": "MEMORIAL",
   "readings": {
    "firstReading": "Isaiah 6:1-8",
-   "psalm": "Psalm 93:1ab, 1cd-2, 5",
+   "psalm": "Psalm 93:1ab, 1cd-2, 5",
    "gospel": "Matthew 10:24-33"
   },
   "usccb": "https://bible.usccb.org/bible/readings/071126.cfm"
@@ -2447,7 +2447,7 @@
   "rank": "OPT_MEMORIAL",
   "readings": {
    "firstReading": "Micah 6:1-4, 6-8",
-   "psalm": "Psalm 50:5-6, 8-9, 16bc-17, 21, 23",
+   "psalm": "Psalm 50:5-6, 8-9, 16bc-17, 21, 23",
    "gospel": "Matthew 12:38-42"
   },
   "usccb": "https://bible.usccb.org/bible/readings/072026.cfm"
@@ -2459,7 +2459,7 @@
   "rank": "OPT_MEMORIAL",
   "readings": {
    "firstReading": "Micah 7:14-15, 18-20",
-   "psalm": "Psalm 85:2-4, 5-6, 7-8",
+   "psalm": "Psalm 85:2-4, 5-6, 7-8",
    "gospel": "Matthew 12:46-50"
   },
   "usccb": "https://bible.usccb.org/bible/readings/072126.cfm"
@@ -2483,7 +2483,7 @@
   "rank": "FEAST",
   "readings": {
    "firstReading": "Jeremiah 2:1-3, 7-8, 12-13",
-   "psalm": "Psalm 36:6-7ab, 8-9, 10-11",
+   "psalm": "Psalm 36:6-7ab, 8-9, 10-11",
    "gospel": "Matthew 13:10-17"
   },
   "usccb": "https://bible.usccb.org/bible/readings/072326.cfm"
@@ -2556,7 +2556,7 @@
   "rank": "MEMORIAL",
   "readings": {
    "firstReading": "Jeremiah 15:10, 16-21",
-   "psalm": "Psalm 59:2-3, 4, 10-11, 17, 18",
+   "psalm": "Psalm 59:2-3, 4, 10-11, 17, 18",
    "gospel": "John 11:19-27"
   },
   "usccb": "https://bible.usccb.org/bible/readings/072926.cfm"
@@ -2568,7 +2568,7 @@
   "rank": "OPT_MEMORIAL",
   "readings": {
    "firstReading": "Jeremiah 18:1-6",
-   "psalm": "Psalm 146:1B-2, 3-4, 5-6ab",
+   "psalm": "Psalm 146:1B-2, 3-4, 5-6ab",
    "gospel": "Matthew 13:47-53"
   },
   "usccb": "https://bible.usccb.org/bible/readings/073026.cfm"
@@ -2580,7 +2580,7 @@
   "rank": "MEMORIAL",
   "readings": {
    "firstReading": "Jeremiah 26:1-9",
-   "psalm": "Psalm 69:5, 8-10, 14",
+   "psalm": "Psalm 69:5, 8-10, 14",
    "gospel": "Matthew 13:54-58"
   },
   "usccb": "https://bible.usccb.org/bible/readings/073126.cfm"
@@ -2617,7 +2617,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "Jeremiah 28:1-17",
-   "psalm": "Psalm 119:29, 43, 79, 80, 95, 102",
+   "psalm": "Psalm 119:29, 43, 79, 80, 95, 102",
    "gospel": "Matthew 14:22-36"
   },
   "usccb": "https://bible.usccb.org/bible/readings/080326.cfm"
@@ -2629,7 +2629,7 @@
   "rank": "MEMORIAL",
   "readings": {
    "firstReading": "Jeremiah 30:1-2, 12-15, 18-22",
-   "psalm": "Psalm 102:16-18, 19-21, 29, 22-23",
+   "psalm": "Psalm 102:16-18, 19-21, 29, 22-23",
    "gospel": "Matthew 14:22-36"
   },
   "usccb": "https://bible.usccb.org/bible/readings/080426.cfm"
@@ -2678,7 +2678,7 @@
   "rank": "MEMORIAL",
   "readings": {
    "firstReading": "Habakkuk 1:12—2:4",
-   "psalm": "Psalm 9:8-9, 10-11, 12-13",
+   "psalm": "Psalm 9:8-9, 10-11, 12-13",
    "gospel": "Matthew 17:14-20"
   },
   "usccb": "https://bible.usccb.org/bible/readings/080826.cfm"
@@ -2703,7 +2703,7 @@
   "rank": "FEAST",
   "readings": {
    "firstReading": "2 Corinthians 9:6-10",
-   "psalm": "Psalm 112:1-2, 5-6, 7-8, 9",
+   "psalm": "Psalm 112:1-2, 5-6, 7-8, 9",
    "gospel": "John 12:24-26"
   },
   "usccb": "https://bible.usccb.org/bible/readings/081026.cfm"
@@ -2886,7 +2886,7 @@
   "rank": "OPT_MEMORIAL",
   "readings": {
    "firstReading": "2 Thessalonians 2:1-3a, 14-17",
-   "psalm": "Psalm 96:10, 11-12, 13",
+   "psalm": "Psalm 96:10, 11-12, 13",
    "gospel": "Matthew 23:23-26"
   },
   "usccb": "https://bible.usccb.org/bible/readings/082526.cfm"
@@ -2898,7 +2898,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "2 Thessalonians 3:6-10, 16-18",
-   "psalm": "Psalm 128:1-2, 4-5",
+   "psalm": "Psalm 128:1-2, 4-5",
    "gospel": "Matthew 23:27-32"
   },
   "usccb": "https://bible.usccb.org/bible/readings/082626.cfm"
@@ -2910,7 +2910,7 @@
   "rank": "MEMORIAL",
   "readings": {
    "firstReading": "1 Corinthians 1:1-9",
-   "psalm": "Psalm 145:2-3, 4-5, 6-7",
+   "psalm": "Psalm 145:2-3, 4-5, 6-7",
    "gospel": "Matthew 24:42-51"
   },
   "usccb": "https://bible.usccb.org/bible/readings/082726.cfm"
@@ -2922,7 +2922,7 @@
   "rank": "MEMORIAL",
   "readings": {
    "firstReading": "1 Corinthians 1:17-25",
-   "psalm": "Psalm 33:1-2, 4-5, 10-11",
+   "psalm": "Psalm 33:1-2, 4-5, 10-11",
    "gospel": "Matthew 25:1-13"
   },
   "usccb": "https://bible.usccb.org/bible/readings/082826.cfm"
@@ -2934,7 +2934,7 @@
   "rank": "MEMORIAL",
   "readings": {
    "firstReading": "1 Corinthians 1:26-31",
-   "psalm": "Psalm 33:12-13, 18-19, 20-21",
+   "psalm": "Psalm 33:12-13, 18-19, 20-21",
    "gospel": "Mark 6:17-29"
   },
   "usccb": "https://bible.usccb.org/bible/readings/082926.cfm"
@@ -2971,7 +2971,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "1 Corinthians 2:10b-16",
-   "psalm": "Psalm 145:8-9, 10-11, 12-13ab, 13cd-14",
+   "psalm": "Psalm 145:8-9, 10-11, 12-13ab, 13cd-14",
    "gospel": "Luke 4:31-37"
   },
   "usccb": "https://bible.usccb.org/bible/readings/090126.cfm"
@@ -3007,7 +3007,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "1 Corinthians 4:1-5",
-   "psalm": "Psalm 37:3-4, 5-6, 27-28, 39-40",
+   "psalm": "Psalm 37:3-4, 5-6, 27-28, 39-40",
    "gospel": "Luke 5:33-39"
   },
   "usccb": "https://bible.usccb.org/bible/readings/090426.cfm"
@@ -3019,7 +3019,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "1 Corinthians 4:6b-15",
-   "psalm": "Psalm 145:17-18, 19-20, 21",
+   "psalm": "Psalm 145:17-18, 19-20, 21",
    "gospel": "Luke 6:1-5"
   },
   "usccb": "https://bible.usccb.org/bible/readings/090526.cfm"
@@ -3044,7 +3044,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "1 Corinthians 5:1-8",
-   "psalm": "Psalm 5:5-6, 7, 12",
+   "psalm": "Psalm 5:5-6, 7, 12",
    "gospel": "Luke 6:6-11"
   },
   "usccb": "https://bible.usccb.org/bible/readings/090726.cfm"
@@ -3080,7 +3080,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "1 Corinthians 8:1b-7, 11-13",
-   "psalm": "Psalm 139:1b-3, 13-14ab, 23-24",
+   "psalm": "Psalm 139:1b-3, 13-14ab, 23-24",
    "gospel": "Luke 6:27-38"
   },
   "usccb": "https://bible.usccb.org/bible/readings/091026.cfm"
@@ -3092,7 +3092,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "1 Corinthians 9:16-19, 22b-27",
-   "psalm": "Psalm 84:3, 4, 5-6, 12",
+   "psalm": "Psalm 84:3, 4, 5-6, 12",
    "gospel": "Luke 6:39-42"
   },
   "usccb": "https://bible.usccb.org/bible/readings/091126.cfm"
@@ -3142,7 +3142,7 @@
   "rank": "MEMORIAL",
   "readings": {
    "firstReading": "1 Corinthians 12:12-14, 27-31a",
-   "psalm": "Psalm 100:1b-2, 3, 4, 5",
+   "psalm": "Psalm 100:1b-2, 3, 4, 5",
    "gospel": "John 19:25-27"
   },
   "usccb": "https://bible.usccb.org/bible/readings/091526.cfm"
@@ -3166,7 +3166,7 @@
   "rank": "OPT_MEMORIAL",
   "readings": {
    "firstReading": "1 Corinthians 15:1-11",
-   "psalm": "Psalm 118:1b-2, 16ab-17, 28",
+   "psalm": "Psalm 118:1b-2, 16ab-17, 28",
    "gospel": "Luke 7:36-50"
   },
   "usccb": "https://bible.usccb.org/bible/readings/091726.cfm"
@@ -3178,7 +3178,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "1 Corinthians 15:12-20",
-   "psalm": "Psalm 17:1bcd, 6-7, 8b, 15",
+   "psalm": "Psalm 17:1bcd, 6-7, 8b, 15",
    "gospel": "Luke 8:1-3"
   },
   "usccb": "https://bible.usccb.org/bible/readings/091826.cfm"
@@ -3190,7 +3190,7 @@
   "rank": "OPT_MEMORIAL",
   "readings": {
    "firstReading": "1 Corinthians 15:35-37, 42-49",
-   "psalm": "Psalm 56:10c-12, 13-14",
+   "psalm": "Psalm 56:10c-12, 13-14",
    "gospel": "Luke 8:4-15"
   },
   "usccb": "https://bible.usccb.org/bible/readings/091926.cfm"
@@ -3227,7 +3227,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "Proverbs 21:1-6, 10-13",
-   "psalm": "Psalm 119:1, 27, 30, 34, 35, 44",
+   "psalm": "Psalm 119:1, 27, 30, 34, 35, 44",
    "gospel": "Luke 8:19-21"
   },
   "usccb": "https://bible.usccb.org/bible/readings/092226.cfm"
@@ -3251,7 +3251,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "Ecclesiastes 1:2-11",
-   "psalm": "Psalm 90:3-4, 5-6, 12-13, 14, 17bc",
+   "psalm": "Psalm 90:3-4, 5-6, 12-13, 14, 17bc",
    "gospel": "Luke 9:7-9"
   },
   "usccb": "https://bible.usccb.org/bible/readings/092426.cfm"
@@ -3336,7 +3336,7 @@
   "rank": "MEMORIAL",
   "readings": {
    "firstReading": "Job 19:21-27",
-   "psalm": "Psalm 27:7-8a, 8b-9abc, 13-14",
+   "psalm": "Psalm 27:7-8a, 8b-9abc, 13-14",
    "gospel": "Luke 10:1-12"
   },
   "usccb": "https://bible.usccb.org/bible/readings/100126.cfm"
@@ -3360,7 +3360,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "Job 42:1-3, 5-6, 12-17",
-   "psalm": "Psalm 119:66, 71, 75, 91, 125, 130",
+   "psalm": "Psalm 119:66, 71, 75, 91, 125, 130",
    "gospel": "Luke 10:17-24"
   },
   "usccb": "https://bible.usccb.org/bible/readings/100326.cfm"
@@ -3385,7 +3385,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "Galatians 1:6-12",
-   "psalm": "Psalm 111:1b-2, 7-8, 9, 10c",
+   "psalm": "Psalm 111:1b-2, 7-8, 9, 10c",
    "gospel": "Luke 10:25-37"
   },
   "usccb": "https://bible.usccb.org/bible/readings/100526.cfm"
@@ -3433,7 +3433,7 @@
   "rank": "OPT_MEMORIAL",
   "readings": {
    "firstReading": "Galatians 3:7-14",
-   "psalm": "Psalm 111:1b-2, 3-4, 5-6",
+   "psalm": "Psalm 111:1b-2, 3-4, 5-6",
    "gospel": "Luke 11:15-26"
   },
   "usccb": "https://bible.usccb.org/bible/readings/100926.cfm"
@@ -3445,7 +3445,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "Galatians 3:22-29",
-   "psalm": "Psalm 105:2-3, 4-5, 6-7",
+   "psalm": "Psalm 105:2-3, 4-5, 6-7",
    "gospel": "Luke 11:27-28"
   },
   "usccb": "https://bible.usccb.org/bible/readings/101026.cfm"
@@ -3482,7 +3482,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "Galatians 5:1-6",
-   "psalm": "Psalm 119:41, 43, 44, 45, 47, 48",
+   "psalm": "Psalm 119:41, 43, 44, 45, 47, 48",
    "gospel": "Luke 11:37-41"
   },
   "usccb": "https://bible.usccb.org/bible/readings/101326.cfm"
@@ -3494,7 +3494,7 @@
   "rank": "OPT_MEMORIAL",
   "readings": {
    "firstReading": "Galatians 5:18-25",
-   "psalm": "Psalm 1:1-2, 3, 4, 6",
+   "psalm": "Psalm 1:1-2, 3, 4, 6",
    "gospel": "Luke 11:42-46"
   },
   "usccb": "https://bible.usccb.org/bible/readings/101426.cfm"
@@ -3506,7 +3506,7 @@
   "rank": "MEMORIAL",
   "readings": {
    "firstReading": "Ephesians 1:1-10",
-   "psalm": "Psalm 98:1, 2-3ab, 3cd-4, 5-6",
+   "psalm": "Psalm 98:1, 2-3ab, 3cd-4, 5-6",
    "gospel": "Luke 11:47-54"
   },
   "usccb": "https://bible.usccb.org/bible/readings/101526.cfm"
@@ -3518,7 +3518,7 @@
   "rank": "OPT_MEMORIAL",
   "readings": {
    "firstReading": "Ephesians 1:11-14",
-   "psalm": "Psalm 33:1-2, 4-5, 12-13",
+   "psalm": "Psalm 33:1-2, 4-5, 12-13",
    "gospel": "Luke 12:1-7"
   },
   "usccb": "https://bible.usccb.org/bible/readings/101626.cfm"
@@ -3530,7 +3530,7 @@
   "rank": "MEMORIAL",
   "readings": {
    "firstReading": "Ephesians 1:15-23",
-   "psalm": "Psalm 8:2-3ab, 4-5, 6-7",
+   "psalm": "Psalm 8:2-3ab, 4-5, 6-7",
    "gospel": "Luke 12:8-12"
   },
   "usccb": "https://bible.usccb.org/bible/readings/101726.cfm"
@@ -3555,7 +3555,7 @@
   "rank": "OPT_MEMORIAL",
   "readings": {
    "firstReading": "Ephesians 2:1-10",
-   "psalm": "Psalm 100:1b-2, 3, 4ab, 4c-5",
+   "psalm": "Psalm 100:1b-2, 3, 4ab, 4c-5",
    "gospel": "Luke 12:13-21"
   },
   "usccb": "https://bible.usccb.org/bible/readings/101926.cfm"
@@ -3567,7 +3567,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "Ephesians 2:12-22",
-   "psalm": "Psalm 85:9ab-10, 11-12, 13-14",
+   "psalm": "Psalm 85:9ab-10, 11-12, 13-14",
    "gospel": "Luke 12:35-38"
   },
   "usccb": "https://bible.usccb.org/bible/readings/102026.cfm"
@@ -3579,7 +3579,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "Ephesians 3:2-12",
-   "psalm": "Isaiah 12:2-3, 4bcd, 5-6",
+   "psalm": "Isaiah 12:2-3, 4bcd, 5-6",
    "gospel": "Luke 12:39-48"
   },
   "usccb": "https://bible.usccb.org/bible/readings/102126.cfm"
@@ -3591,7 +3591,7 @@
   "rank": "OPT_MEMORIAL",
   "readings": {
    "firstReading": "Ephesians 3:14-21",
-   "psalm": "Psalm 33:1-2, 4-5, 11-12, 18-19",
+   "psalm": "Psalm 33:1-2, 4-5, 11-12, 18-19",
    "gospel": "Luke 12:49-53"
   },
   "usccb": "https://bible.usccb.org/bible/readings/102226.cfm"
@@ -3615,7 +3615,7 @@
   "rank": "OPT_MEMORIAL",
   "readings": {
    "firstReading": "Ephesians 4:7-16",
-   "psalm": "Psalm 122:1-2, 3-4ab, 4cd-5",
+   "psalm": "Psalm 122:1-2, 3-4ab, 4cd-5",
    "gospel": "Luke 13:1-9"
   },
   "usccb": "https://bible.usccb.org/bible/readings/102426.cfm"
@@ -3640,7 +3640,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "Ephesians 4:32–5:8",
-   "psalm": "Psalm 1:1-2, 3, 4, 6",
+   "psalm": "Psalm 1:1-2, 3, 4, 6",
    "gospel": "Luke 13:10-17"
   },
   "usccb": "https://bible.usccb.org/bible/readings/102626.cfm"
@@ -3652,7 +3652,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "Ephesians 5:21-33",
-   "psalm": "Psalm 128:1-2, 3, 4-5",
+   "psalm": "Psalm 128:1-2, 3, 4-5",
    "gospel": "Luke 13:18-21"
   },
   "usccb": "https://bible.usccb.org/bible/readings/102726.cfm"
@@ -3688,7 +3688,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "Philippians 1:1-11",
-   "psalm": "Psalm 111:1-2, 3-4, 5-6",
+   "psalm": "Psalm 111:1-2, 3-4, 5-6",
    "gospel": "Luke 14:1-6"
   },
   "usccb": "https://bible.usccb.org/bible/readings/103026.cfm"
@@ -3700,7 +3700,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "Philippians 1:18b-26",
-   "psalm": "Psalm 42:2, 3, 5cdef",
+   "psalm": "Psalm 42:2, 3, 5cdef",
    "gospel": "Luke 14:1, 7-11"
   },
   "usccb": "https://bible.usccb.org/bible/readings/103126.cfm"
@@ -3738,7 +3738,7 @@
   "rank": "OPT_MEMORIAL",
   "readings": {
    "firstReading": "Philippians 2:5-11",
-   "psalm": "Psalm 22:26b-27, 28-30ab, 30e, 31-32",
+   "psalm": "Psalm 22:26b-27, 28-30ab, 30e, 31-32",
    "gospel": "Luke 14:15-24"
   },
   "usccb": "https://bible.usccb.org/bible/readings/110326.cfm"
@@ -3749,8 +3749,8 @@
   "name": "Saint Charles Borromeo, Bishop",
   "rank": "MEMORIAL",
   "readings": {
-   "firstReading": "Phiippians 2:12-18",
-   "psalm": "Psalm 27:1, 4, 13-14",
+   "firstReading": "Philippians 2:12-18",
+   "psalm": "Psalm 27:1, 4, 13-14",
    "gospel": "Luke 14:25-33"
   },
   "usccb": "https://bible.usccb.org/bible/readings/110426.cfm"
@@ -3762,7 +3762,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "Philippians 3:3-8a",
-   "psalm": "Psalm 105:2-3, 4-5, 6-7",
+   "psalm": "Psalm 105:2-3, 4-5, 6-7",
    "gospel": "Luke 15:1-10"
   },
   "usccb": "https://bible.usccb.org/bible/readings/110526.cfm"
@@ -3786,7 +3786,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "Philippians 4:10-19",
-   "psalm": "Psalm 112:1b-2, 5-6, 8a, 9",
+   "psalm": "Psalm 112:1b-2, 5-6, 8a, 9",
    "gospel": "Luke 16:9-15"
   },
   "usccb": "https://bible.usccb.org/bible/readings/110726.cfm"
@@ -3848,7 +3848,7 @@
   "rank": "MEMORIAL",
   "readings": {
    "firstReading": "Philemon 7-20",
-   "psalm": "Psalm 146:7, 8-9a, 9bc-10",
+   "psalm": "Psalm 146:7, 8-9a, 9bc-10",
    "gospel": "Luke 17:20-25"
   },
   "usccb": "https://bible.usccb.org/bible/readings/111226.cfm"
@@ -3860,7 +3860,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "2 John 4-9",
-   "psalm": "Psalm 119:1, 2, 10, 11, 17, 18",
+   "psalm": "Psalm 119:1, 2, 10, 11, 17, 18",
    "gospel": "Luke 17:26-37"
   },
   "usccb": "https://bible.usccb.org/bible/readings/111326.cfm"
@@ -3897,7 +3897,7 @@
   "rank": "OPT_MEMORIAL",
   "readings": {
    "firstReading": "Revelation 1:1-4; 2:1-5",
-   "psalm": "Psalm 1:1-2, 3, 4, 6",
+   "psalm": "Psalm 1:1-2, 3, 4, 6",
    "gospel": "Luke 18:35-43"
   },
   "usccb": "https://bible.usccb.org/bible/readings/111626.cfm"
@@ -3909,7 +3909,7 @@
   "rank": "MEMORIAL",
   "readings": {
    "firstReading": "Revelation 3:1-6, 14-22",
-   "psalm": "Psalm 15:2-3a, 3bc-4ab, 5",
+   "psalm": "Psalm 15:2-3a, 3bc-4ab, 5",
    "gospel": "Luke 19:1-10"
   },
   "usccb": "https://bible.usccb.org/bible/readings/111726.cfm"
@@ -3933,7 +3933,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "Revelation 5:1-10",
-   "psalm": "Psalm 149:1b-2, 3-4, 5-6b, 9b",
+   "psalm": "Psalm 149:1b-2, 3-4, 5-6b, 9b",
    "gospel": "Luke 19:41-44"
   },
   "usccb": "https://bible.usccb.org/bible/readings/111926.cfm"
@@ -4006,7 +4006,7 @@
   "rank": "OPT_MEMORIAL",
   "readings": {
    "firstReading": "Revelation 15:1-4",
-   "psalm": "Psalm 98:1, 2-3ab, 7-8, 9",
+   "psalm": "Psalm 98:1, 2-3ab, 7-8, 9",
    "gospel": "Luke 21:12-19"
   },
   "usccb": "https://bible.usccb.org/bible/readings/112526.cfm"
@@ -4031,7 +4031,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "Revelation 20:1-4, 11—21:2",
-   "psalm": "Psalm 84:3, 4, 5-6a, 8a",
+   "psalm": "Psalm 84:3, 4, 5-6a, 8a",
    "gospel": "Luke 21:29-33"
   },
   "usccb": "https://bible.usccb.org/bible/readings/112726.cfm"
@@ -4043,7 +4043,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "Revelation 22:1-7",
-   "psalm": "Psalm 95:1-2, 3-5, 6-7ab",
+   "psalm": "Psalm 95:1-2, 3-5, 6-7ab",
    "gospel": "Luke 21:34-36"
   },
   "usccb": "https://bible.usccb.org/bible/readings/112826.cfm"
@@ -4140,7 +4140,7 @@
   "rank": "SUNDAY",
   "readings": {
    "firstReading": "Isaiah 40:1-5, 9-11",
-   "psalm": "Psalm 85:9-10-11-12, 13-14",
+   "psalm": "Psalm 85:9-10, 11-12, 13-14",
    "secondReading": "2 Peter 3:8-14",
    "gospel": "Mark 1:1-8"
   },
@@ -4263,7 +4263,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "Isaiah 45:6c-8, 18, 21c-25",
-   "psalm": "Psalm 85:9ab, 10, 11-12, 13-14",
+   "psalm": "Psalm 85:9ab, 10, 11-12, 13-14",
    "gospel": "Luke 7:18b-23"
   },
   "usccb": "https://bible.usccb.org/bible/readings/121626.cfm"
@@ -4836,6 +4836,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "Hebrews 11:32-40",
+   "psalm": "Psalm 31:20, 21, 22, 23, 24",
    "gospel": "Mark 5:1-20"
   },
   "usccb": "https://bible.usccb.org/bible/readings/020127.cfm"
@@ -5249,7 +5250,7 @@
   "rank": "SUNDAY",
   "readings": {
    "firstReading": "2 Chronicles 36:14-16, 19-23",
-   "psalm": "137:1-2, 3, 4-5, 6",
+   "psalm": "Psalm 137:1-2, 3, 4-5, 6",
    "secondReading": "Ephesians 2:4-10",
    "gospel": "John 3:14-21"
   },
@@ -5419,10 +5420,10 @@
   "name": "Palm Sunday",
   "rank": "SUNDAY",
   "readings": {
-   "gospel": "Mark 14:1-15:47",
    "firstReading": "Isaiah 50:4-7",
    "psalm": "Psalm 22:8-9, 17-18, 19-20, 23-24",
-   "secondReading": "Philippians 2:6-11"
+   "secondReading": "Philippians 2:6-11",
+   "gospel": "Mark 14:1-15:47"
   },
   "usccb": "https://bible.usccb.org/bible/readings/032127.cfm"
  },
@@ -6153,7 +6154,7 @@
   "name": "Saint Bernardine of Siena, Priest",
   "rank": "OPT_MEMORIAL",
   "readings": {
-   "firstReading": "Sirarch 5:1-8",
+   "firstReading": "Sirach 5:1-8",
    "psalm": "Psalm 1:1-4, 6",
    "gospel": "Mark 9:41-50"
   },
@@ -7081,7 +7082,7 @@
   "readings": {
    "firstReading": "Numbers 13:1-2, 25–14:1, 26a-29a, 34-35",
    "psalm": "Psalm 106:6-7ab, 13-14, 21-22, 23",
-   "gospel": "Matthew 15: 21-28"
+   "gospel": "Matthew 15:21-28"
   },
   "usccb": "https://bible.usccb.org/bible/readings/080427.cfm"
  },
@@ -7154,7 +7155,7 @@
   "rank": "FEAST",
   "readings": {
    "firstReading": "2 Corinthians 9:6-10",
-   "psalm": "Psalm 112:1-2, 5-6, 7-8, 9",
+   "psalm": "Psalm 112:1-2, 5-6, 7-8, 9",
    "gospel": "John 12:24-26"
   },
   "usccb": "https://bible.usccb.org/bible/readings/081027.cfm"
@@ -7822,7 +7823,7 @@
   "name": "Saint Francis of Assisi",
   "rank": "MEMORIAL",
   "readings": {
-   "firstReading": "Jonah 1:1–2:1-2, 11",
+   "firstReading": "Jonah 1:1–2:2, 11",
    "psalm": "Jonah 2:3, 4, 5, 8",
    "gospel": "Luke 10:25-37"
   },
@@ -8702,7 +8703,7 @@
   "rank": "FERIA",
   "readings": {
    "firstReading": "Isaiah 45:6c-8, 18, 21c-25",
-   "psalm": "Psalm 85:9ab, 10, 11-12, 13-14",
+   "psalm": "Psalm 85:9ab, 10, 11-12, 13-14",
    "gospel": "Luke 7:18b-23"
   },
   "usccb": "https://bible.usccb.org/bible/readings/121527.cfm"

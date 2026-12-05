@@ -1,13 +1,20 @@
 // @ts-check
 import { defineConfig, fontProviders } from 'astro/config';
 
-/** Latin font files from an installed @fontsource package (all Bible text is Latin-1). */
+/** @typedef {{ src: [string], weight: number, style: 'normal' | 'italic' }} Variant */
+/**
+ * Latin font files from an installed @fontsource package (all Bible text is Latin-1).
+ * @param {string} pkg
+ * @param {[number, 'normal' | 'italic'][]} list
+ */
 const variants = (pkg, list) =>
-  list.map(([weight, style]) => ({
-    src: [`@fontsource/${pkg}/files/${pkg}-latin-${weight}-${style}.woff2`],
-    weight,
-    style,
-  }));
+  /** @type {[Variant, ...Variant[]]} */ (
+    list.map(([weight, style]) => ({
+      src: [`@fontsource/${pkg}/files/${pkg}-latin-${weight}-${style}.woff2`],
+      weight,
+      style,
+    }))
+  );
 
 // https://astro.build/config
 export default defineConfig({

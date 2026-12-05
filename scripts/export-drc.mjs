@@ -1,12 +1,15 @@
 // Export the Douay-Rheims (Challoner) Bible from the catholic-apologist bible_scholar.db
 // (opened read-only) to src/data/bible/drc/, one JSON file per book, Catholic canon order.
 // Vulgate versification: Psalm titles are verse 1, Psalms follow Vulgate numbering.
-// Run: node scripts/export-drc.mjs [path/to/bible_scholar.db]
+// Run: node scripts/export-drc.mjs <path/to/bible_scholar.db>
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { DatabaseSync } from 'node:sqlite';
 
-const DB = process.argv[2] ??
-  'C:/Users/Admin/Documents/Playground/YouTube/.agents/skills/catholic-apologist/bible-scholar/data/bible_scholar.db';
+const DB = process.argv[2];
+if (!DB) {
+  console.error('Usage: node scripts/export-drc.mjs <path/to/bible_scholar.db>');
+  process.exit(1);
+}
 const OUT = new URL('../src/data/bible/drc/', import.meta.url);
 
 // [code in the database, display name]

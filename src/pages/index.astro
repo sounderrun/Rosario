@@ -3,16 +3,15 @@ import { Picture } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import { getDailyVerses, dayIndex } from '../lib/votd';
 import painting from '../assets/calling-of-saint-matthew.jpg';
-import { RANKS, dayHref, getDays } from '../lib/liturgy';
+import { dayHref, dayMeta, dayRefs, fallbackDay, getDays } from '../lib/liturgy';
 
 const verses = getDailyVerses();
 // Shown without JavaScript; the script below picks the visitor's own date.
 const v = verses[dayIndex(new Date()) % verses.length];
 
 const days = getDays();
-const buildDate = new Date().toISOString().slice(0, 10);
-const today = days.find((d) => d.date >= buildDate) ?? days.at(-1)!;
-const todayMeta = [today.season, RANKS[today.rank]].filter((x, i, a) => x && a.indexOf(x) === i).join(' · ');
+const today = fallbackDay();
+const todayMeta = dayMeta(today);
 
 const SECTIONS = [
   { label: 'Bible', href: '/bible/webc/', note: 'WEBC and Douay-Rheims' },
@@ -28,8 +27,9 @@ const SECTIONS = [
       class="painting"
       src={painting}
       formats={['avif', 'webp']}
-      widths={[800, 1400, 2000, 2800]}
+      widths={[640, 1200, 1800]}
       sizes="100vw"
+      quality={70}
       alt=""
       loading="eager"
       fetchpriority="high"
@@ -54,7 +54,7 @@ const SECTIONS = [
       <a class="today-link" href={dayHref(today.date)} data-href>
         <span class="today-meta" data-meta>{todayMeta}</span>
         <span class="today-name" data-name>{today.name}</span>
-        <span class="today-refs" data-refs>{Object.values(today.readings).join(' · ')}</span>
+        <span class="today-refs" data-refs>{dayRefs(today).join(' · ')}</span>
       </a>
     </div>
   </section>
@@ -72,31 +72,67 @@ const SECTIONS = [
   </nav>
   <script is:inline type="application/json" id="votd-data" set:html={JSON.stringify(verses)} />
   <script>
+    interface DailyVerseItem {
+      r: string;
+      h: string;
+      t: string;
+      s: string;
+    }
+
+    interface LiturgyDaySummary {
+      meta: string;
+      name: string;
+      refs: string[];
+    }
+
     (() => {
-      const list = JSON.parse(document.getElementById('votd-data').textContent);
+      const dataEl = document.getElementById('votd-data');
+      const box = document.getElementById('votd');
+      if (!dataEl?.textContent || !box) return;
+      const list = JSON.parse(dataEl.textContent) as DailyVerseItem[];
       const d = new Date();
       const v = list[Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5) % list.length];
-      const box = document.getElementById('votd');
-      box.dataset.size = v.s;
-      box.querySelector('[data-text]').textContent = v.t;
-      const ref = box.querySelector('[data-ref]');
-      ref.textContent = v.r;
-      ref.href = v.h;
+      const textEl = box.querySelector<HTMLElement>('[data-text]');
+      const ref = box.querySelector<HTMLAnchorElement>('[data-ref]');
+      if (v && textEl && ref) {
+        box.dataset.size = v.s;
+        textEl.textContent = v.t;
+        ref.textContent = v.r;
+        ref.href = v.h;
+      }
+      box.closest('.copy')?.classList.add('ready');
     })();
 
     // Today's Mass for the visitor's own date.
     (async () => {
       const box = document.getElementById('today');
+      if (!box) return;
       const d = new Date();
       const date = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-      if (date < box.dataset.first || date > box.dataset.last) return;
-      const res = await fetch(`/liturgy/${date}.json`);
-      if (!res.ok) return;
-      const day = await res.json();
-      box.querySelector('[data-href]').href = `/liturgy/${date}/`;
-      box.querySelector('[data-meta]').textContent = day.meta;
-      box.querySelector('[data-name]').textContent = day.name;
-      box.querySelector('[data-refs]').textContent = day.refs.join(' · ');
+      const { first, last } = box.dataset;
+      if (!first || !last || date < first || date > last) {
+        box.hidden = true;
+        return;
+      }
+      const hrefEl = box.querySelector<HTMLAnchorElement>('[data-href]');
+      const metaEl = box.querySelector<HTMLElement>('[data-meta]');
+      const nameEl = box.querySelector<HTMLElement>('[data-name]');
+      const refsEl = box.querySelector<HTMLElement>('[data-refs]');
+      if (!hrefEl || !metaEl || !nameEl || !refsEl) return;
+      hrefEl.href = `/liturgy/${date}/`;
+      try {
+        const res = await fetch(`/liturgy/${date}.json`);
+        if (!res.ok) {
+          box.hidden = true;
+          return;
+        }
+        const day = (await res.json()) as LiturgyDaySummary;
+        metaEl.textContent = day.meta;
+        nameEl.textContent = day.name;
+        refsEl.textContent = day.refs.join(' · ');
+      } catch {
+        box.hidden = true;
+      }
     })();
   </script>
 </Base>
@@ -116,11 +152,10 @@ const SECTIONS = [
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
-    min-height: 100svh;
+    min-height: calc(100svh - var(--tabbar-h) - env(safe-area-inset-bottom));
     overflow: hidden;
   }
 
-  .painting :global(img),
   .painting {
     position: absolute;
     inset: 0;
@@ -228,7 +263,6 @@ const SECTIONS = [
   }
 
   .credit {
-    margin: 0;
     padding-block: 0 1.25rem;
     text-align: right;
     font-size: 0.8125rem;
@@ -324,6 +358,7 @@ const SECTIONS = [
   @media (min-width: 48rem) {
     .hero {
       justify-content: center;
+      min-height: 100svh;
     }
 
     .hero::after {
@@ -359,9 +394,12 @@ const SECTIONS = [
   }
 
   @media (prefers-reduced-motion: no-preference) {
-    .reveal {
-      animation: rise 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
-      animation-delay: calc(var(--i) * 120ms);
+    .copy:not(.ready) .reveal {
+      animation: rise-wait 0.9s cubic-bezier(0.16, 1, 0.3, 1) calc(350ms + var(--i) * 120ms) both;
+    }
+
+    .copy.ready .reveal {
+      animation: rise 0.9s cubic-bezier(0.16, 1, 0.3, 1) calc(var(--i) * 120ms) both;
     }
 
     /* Stagger set here, not in style attributes, so the CSP needs no 'unsafe-hashes'. */
@@ -369,6 +407,13 @@ const SECTIONS = [
     blockquote { --i: 1; }
     figcaption { --i: 2; }
     .cta { --i: 3; }
+
+    @keyframes rise-wait {
+      from {
+        opacity: 0;
+        transform: translateY(0.6rem);
+      }
+    }
 
     @keyframes rise {
       from {

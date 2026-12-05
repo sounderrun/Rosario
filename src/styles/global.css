@@ -30,7 +30,6 @@
   --fs-small: 0.875rem;
   --fs-ui: 1rem;
   --fs-text: clamp(1.125rem, 1.08rem + 0.2vw, 1.1875rem);
-  --fs-h3: 1.3125rem;
   --fs-h2: 1.75rem;
   --fs-h1: clamp(2.25rem, 1.7rem + 2.4vw, 3.25rem);
 }
@@ -160,6 +159,65 @@ a {
 
 .skip-link:focus {
   top: 1rem;
+}
+
+:where(main) .bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+  margin-bottom: clamp(1.75rem, 5vh, 3rem);
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  min-height: 2.75rem;
+  color: var(--ink-soft);
+  text-decoration: none;
+}
+
+.back:hover {
+  color: var(--accent);
+}
+
+.pager {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+}
+
+.pager a {
+  display: grid;
+  gap: 0.1rem;
+  padding-block: 0.5rem;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.pager .next {
+  grid-column: 2;
+  text-align: right;
+}
+
+:where(.pager) .rubric {
+  font-size: 0.9375rem;
+}
+
+:where(.pager) .where {
+  font-family: var(--font-display), Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+:where(.pager) a:hover .where {
+  color: var(--accent);
 }
 
 /* Phones: leave room for the fixed tab bar. */

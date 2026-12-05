@@ -5,8 +5,6 @@ export const NAV = [
   { key: 'trivia', label: 'Trivia', href: '/trivia/', match: '/trivia' },
 ] as const;
 
-export type NavKey = (typeof NAV)[number]['key'];
-
 /** aria-current value for a nav link: "page" on the section's own page, "true" inside it. */
 export function currentFor(pathname: string, item: (typeof NAV)[number]) {
   const path = pathname.endsWith('/') ? pathname : `${pathname}/`;
