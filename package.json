@@ -18,12 +18,12 @@
   "dependencies": {
     "@fontsource/cormorant-garamond": "^5.3.0",
     "@fontsource/literata": "^5.3.0",
-    "astro": "^7.3.8"
+    "astro": "^7.4.14"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@types/node": "^26.6.11",
-    "typescript": "^6.0.3",
-    "wrangler": "^4.150.0"
+    "typescript": "^7.0.2",
+    "wrangler": "^4.170.0"
   }
 }
