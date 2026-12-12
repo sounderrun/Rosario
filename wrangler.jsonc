@@ -1,6 +1,7 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "rosario",
+  "workers_dev": false,
   "compatibility_date": "2026-10-14",
   "assets": {
     "directory": "./dist",
