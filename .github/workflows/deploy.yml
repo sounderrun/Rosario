@@ -20,7 +20,7 @@ jobs:
     # Environment secrets reach only jobs from branches its rules allow (main).
     environment:
       name: production
-      url: https://rosario.osario.workers.dev
+      url: https://catholicmaxxing.cv
     steps:
       # Actions pinned to full commit SHAs: a moved tag can't swap in new code.
       # Dependabot updates the SHA and the version comment.

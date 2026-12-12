@@ -18,6 +18,7 @@ const variants = (pkg, list) =>
 
 // https://astro.build/config
 export default defineConfig({
+  site: 'https://catholicmaxxing.cv',
   redirects: {
     '/bible': '/bible/webc/',
   },
